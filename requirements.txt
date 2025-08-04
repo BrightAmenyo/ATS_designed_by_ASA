@@ -1,0 +1,27 @@
+# Core Data Science Libraries
+numpy==1.24.3
+pandas==2.0.2
+scikit-learn==1.2.2
+
+# NLP Libraries
+nltk==3.8.1
+spacy==3.5.3
+
+# Web Framework
+flask==2.3.2
+
+# Document Processing
+python-docx==0.8.11
+python-pptx==0.6.21
+pdfminer.six==20221105
+beautifulsoup4==4.12.2
+
+# Dashboard & UI Libraries
+streamlit==1.28.0
+plotly==5.17.0
+streamlit-option-menu==0.3.6
+streamlit-aggrid==0.3.4
+streamlit-card==0.0.61
+
+# System Utilities
+psutil==5.9.5
